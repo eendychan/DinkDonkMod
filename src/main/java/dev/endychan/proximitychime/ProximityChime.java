@@ -2,6 +2,8 @@ package dev.endychan.proximitychime;
 
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.protocol.game.ClientboundSoundPacket;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
@@ -80,7 +82,12 @@ public class ProximityChime implements ModInitializer {
 
         // each player hears it at most once per check, only on their own client
         for (ServerPlayer player : toNotify) {
-            player.playNotifySound(SOUND, SoundSource.PLAYERS, VOLUME, PITCH);
+            player.connection.send(new ClientboundSoundPacket(
+                    BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SOUND),
+                    SoundSource.PLAYERS,
+                    player.getX(), player.getY(), player.getZ(),
+                    VOLUME, PITCH,
+                    player.getRandom().nextLong()));
         }
     }
 }
