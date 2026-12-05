@@ -12,7 +12,7 @@ A server-side Fabric mod for Minecraft 26.3.
 
 ## Build
 
-Requires Java 25 and Gradle 9.2.1 or newer compatible with the configured Loom version.
+Requires Java 25 and Gradle 9.8.0 (required by Fabric Loom 1.19.4).
 
 ```bash
 gradle build --no-daemon
