@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "proximity_chime",
+  "version": "${version}",
+  "name": "Proximity Chime",
+  "description": "Plays a short chime to players who come within 5 blocks of each other. Server-side only.",
+  "authors": ["Endychan"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.endychan.proximitychime.ProximityChime"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

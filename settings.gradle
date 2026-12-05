@@ -1,9 +1,8 @@
 pluginManagement {
     repositories {
         maven { url = 'https://maven.fabricmc.net/' }
-        gradlePluginPortal()
         mavenCentral()
+        gradlePluginPortal()
     }
 }
-
-rootProject.name = 'ProximityDing'
+rootProject.name = 'proximity-chime'
