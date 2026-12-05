@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "proximity_ding",
+  "version": "${version}",
+  "name": "Proximity Ding",
+  "description": "Plays a short sound privately to two players when they come within five blocks of each other.",
+  "authors": ["endychan"],
+  "environment": "server",
+  "entrypoints": {
+    "main": ["ru.endychan.proximityding.ProximityDingMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
